@@ -1,0 +1,34 @@
+/* Hero */
+.hero-consultorio {
+    background: linear-gradient(135deg, #2c5f6f 0%, #5b8c8c 100%);
+    color: #ffffff;
+    border-radius: 1rem;
+}
+
+.hero-consultorio .display-5 {
+    color: #ffffff;
+}
+
+.hero-consultorio p {
+    color: #e8f1f1;
+}
+
+.hero-consultorio .btn-outline-dark {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.hero-consultorio .btn-outline-dark:hover {
+    background-color: #ffffff;
+    color: #2c5f6f;
+}
+
+.hero-consultorio .btn-dark {
+    background-color: #ffffff;
+    color: #2c5f6f;
+    border: none;
+}
+
+.hero-consultorio .btn-dark:hover {
+    background-color: #e8f1f1;
+}
